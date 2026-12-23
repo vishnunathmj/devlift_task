@@ -1,0 +1,17 @@
+{
+  "name": "ecs-chat-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Express backend connecting Claude Tool Use with AWS ECS",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@aws-sdk/client-ecs": "^3.750.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
